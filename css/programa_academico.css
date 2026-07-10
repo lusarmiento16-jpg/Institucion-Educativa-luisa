@@ -1,0 +1,228 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.main-header{
+    background-color: #e5e5e5;
+    padding: 15px 20px;
+}
+
+.header-left{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo-container img{
+    width: 80px;
+    height: auto;
+}
+
+.title-container h1{
+    margin: 0;
+    font-size: 28px;
+    color: #000;
+    font-family: sans-serif;
+}
+
+.slogan{
+    margin-top: 5px;
+    font-size: 16px;
+    font-style: italic;
+    color: #666;
+}
+
+nav{
+    background-color: #757070;
+}
+
+.menu{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+
+    list-style: none;
+}
+
+.menu li{
+    position: relative;
+}
+
+.menu a{
+    display: block;
+    padding: 15px 20px;
+
+    text-decoration: none;
+    color: #101010;
+}
+
+.menu a:hover{
+    background-color: #2e5597;
+    color: #000;
+}
+
+.submenu{
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 210px;
+    list-style: none;
+    background-color: #2e5597;
+}
+
+.con-submenu:hover .submenu{
+    display: block;
+}
+
+.submenu a{
+    padding: 12px 20px;
+    color: #000;
+}
+
+.submenu a:hover{
+    background-color: #3f6bb5;
+}
+.programas{
+    width:90%;
+    max-width:1200px;
+    margin:50px auto;
+    text-align:center;
+}
+
+.programas h1{
+    font-size:45px;
+    color:#0B3C78;
+    margin-bottom:15px;
+}
+
+.descripcion{
+    max-width:800px;
+    margin:0 auto 40px;
+    font-size:18px;
+    color:#555;
+    line-height:1.6;
+}
+
+.contenedor-programas{
+    display:flex;
+    flex-direction:column;
+    gap:40px;
+}
+
+.programa{
+    width:100%;
+    height:350px;
+    border-radius:15px;
+    overflow:hidden;
+    position:relative;
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    box-shadow:0 8px 20px rgba(0,0,0,.3);
+    transition:.3s;
+}
+
+.programa:hover{
+    transform:scale(1.02);
+}
+
+.preescolar{
+    background-image:
+    linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),
+    url("../img/programa preescolar.jpg");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+}
+
+.primaria{
+    background-image:
+    linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),
+    url("../img/programa primaria.jpeg");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+}
+
+.bachillerato{
+    background-image:
+    linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),
+    url("../img/programa bachillerato.jpeg");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+}
+.contenido{
+    position:absolute;
+    inset:0;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:40px;
+    color:#fff;
+}
+
+.contenido h2{
+    font-size:42px;
+    margin-bottom:20px;
+    text-shadow:2px 2px 8px rgba(0,0,0,.8);
+}
+
+.contenido p{
+    width:70%;
+    font-size:19px;
+    line-height:1.8;
+    margin-bottom:30px;
+    text-shadow:2px 2px 6px rgba(0,0,0,.8);
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 30px;
+    background:#2E86DE;
+    color:#fff;
+    text-decoration:none;
+    border-radius:30px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#0B3C78;
+    transform:scale(1.08);
+}
+
+@media(max-width:768px){
+
+    .programa{
+        height:300px;
+    }
+
+    .contenido h2{
+        font-size:32px;
+    }
+
+    .contenido p{
+        width:90%;
+        font-size:16px;
+    }
+
+    .programas h1{
+        font-size:35px;
+    }
+
+}
+footer{
+    background-color:#1f3864;
+    color:white;
+    padding:25px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}

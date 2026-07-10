@@ -1,0 +1,252 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.main-header{
+    background-color: #e5e5e5;
+    padding: 15px 20px;
+}
+
+.header-left{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo-container img{
+    width: 80px;
+    height: auto;
+}
+
+.title-container h1{
+    margin: 0;
+    font-size: 28px;
+    color: #000;
+    font-family: sans-serif;
+}
+
+.slogan{
+    margin-top: 5px;
+    font-size: 16px;
+    font-style: italic;
+    color: #666;
+}
+
+nav{
+    background-color: #757070;
+}
+
+.menu{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+
+    list-style: none;
+}
+
+.menu li{
+    position: relative;
+}
+
+.menu a{
+    display: block;
+    padding: 15px 20px;
+
+    text-decoration: none;
+    color: #101010;
+}
+
+.menu a:hover{
+    background-color: #2e5597;
+    color: #000;
+}
+
+.submenu{
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 210px;
+    list-style: none;
+    background-color: #2e5597;
+}
+
+.con-submenu:hover .submenu{
+    display: block;
+}
+
+.submenu a{
+    padding: 12px 20px;
+    color: #000;
+}
+
+.submenu a:hover{
+    background-color: #3f6bb5;
+}
+.banner-preescolar{
+    height:500px;
+    background-image:linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),url("../img/programa preescolar.jpg");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.banner-texto{
+    color:white;
+    text-align:center;
+}
+
+.banner-texto h1{
+    font-size:55px;
+    margin-bottom:20px;
+}
+
+.banner-texto p{
+    font-size:22px;
+}
+
+.informacion{
+    width:90%;
+    max-width:1100px;
+    margin:60px auto;
+}
+
+.informacion h2{
+    color:#0B3C78;
+    margin-bottom:25px;
+    text-align:center;
+}
+
+.informacion p{
+    font-size:18px;
+    line-height:1.9;
+    text-align:justify;
+    margin-bottom:20px;
+}
+
+.beneficios{
+    background:#eef5fc;
+    padding:60px 30px;
+}
+
+.beneficios h2{
+    text-align:center;
+    color:#0B3C78;
+    margin-bottom:40px;
+}
+
+.contenedor-beneficios{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:25px;
+}
+
+.beneficio{
+    background:white;
+    padding:30px;
+    border-radius:12px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+.beneficio i{
+    font-size:45px;
+    color:#2E86DE;
+    margin-bottom:20px;
+}
+
+.beneficio h3{
+    margin-bottom:15px;
+    color:#0B3C78;
+}
+
+.video{
+    width:90%;
+    max-width:900px;
+    margin:70px auto;
+    text-align:center;
+}
+
+.video h2{
+    color:#0B3C78;
+    margin-bottom:30px;
+}
+
+.video video{
+    width:100%;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+}
+
+.formulario{
+    width:90%;
+    max-width:700px;
+    margin:70px auto;
+    background:white;
+    padding:40px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,.15);
+}
+
+.formulario h2{
+    text-align:center;
+    color:#0B3C78;
+    margin-bottom:30px;
+}
+
+.formulario input,
+.formulario select,
+.formulario textarea{
+    width:100%;
+    padding:14px;
+    margin-bottom:18px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:16px;
+}
+
+.formulario textarea{
+    height:130px;
+    resize:none;
+}
+
+.formulario button{
+    width:100%;
+    padding:15px;
+    background:#0B3C78;
+    color:white;
+    border:none;
+    border-radius:8px;
+    font-size:18px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.formulario button:hover{
+    background:#2E86DE;
+}
+
+@media(max-width:768px){
+
+    .contenedor-beneficios{
+        grid-template-columns:1fr;
+    }
+
+    .banner-texto h1{
+        font-size:38px;
+    }
+
+}
+footer{
+       background-color:#1f3864;
+    color:white;
+    padding:25px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}

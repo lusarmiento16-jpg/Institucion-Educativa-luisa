@@ -1,0 +1,390 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.main-header{
+    background-color: #e5e5e5;
+    padding: 15px 20px;
+}
+
+.header-left{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo-container img{
+    width: 80px;
+    height: auto;
+}
+
+.title-container h1{
+    margin: 0;
+    font-size: 28px;
+    color: #000;
+    font-family: sans-serif;
+}
+
+.slogan{
+    margin-top: 5px;
+    font-size: 16px;
+    font-style: italic;
+    color: #666;
+}
+
+nav{
+    background-color: #757070;
+}
+
+.menu{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+
+    list-style: none;
+}
+
+.menu li{
+    position: relative;
+}
+
+.menu a{
+    display: block;
+    padding: 15px 20px;
+
+    text-decoration: none;
+    color: #101010;
+}
+
+.menu a:hover{
+    background-color: #2e5597;
+    color: #000;
+}
+
+.submenu{
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 210px;
+    list-style: none;
+    background-color: #2e5597;
+}
+
+.con-submenu:hover .submenu{
+    display: block;
+}
+
+.submenu a{
+    padding: 12px 20px;
+    color: #000;
+}
+
+.submenu a:hover{
+    background-color: #3f6bb5;
+}
+
+main{
+    width:90%;
+    max-width:1200px;
+    margin:40px auto;
+}
+
+.banner-bachillerato{
+    width:100%;
+    height:550px;
+
+    background:
+    linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),
+    url("../img/bachillerato.jpeg");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    border-radius:15px;
+    margin-bottom:50px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    box-shadow:0 8px 20px rgba(0,0,0,.25);
+}
+
+.banner-texto{
+    width:90%;
+    max-width:900px;
+    color:white;
+}
+
+.banner-texto h1{
+    font-size:60px;
+    margin-bottom:20px;
+    text-shadow:3px 3px 8px rgba(0,0,0,.6);
+}
+
+.banner-texto p{
+    font-size:28px;
+    line-height:1.6;
+    text-shadow:2px 2px 6px rgba(0,0,0,.6);
+}
+
+.informacion{
+    background:white;
+    padding:40px;
+    border-radius:15px;
+    margin-bottom:40px;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+.informacion h2{
+    text-align:center;
+    color:#0B3C78;
+    margin-bottom:25px;
+    font-size:35px;
+}
+
+.informacion p{
+    font-size:18px;
+    text-align:justify;
+    margin-bottom:20px;
+}
+
+.beneficios{
+    margin-bottom:50px;
+}
+
+.beneficios h2{
+    text-align:center;
+    color:#0B3C78;
+    margin-bottom:40px;
+    font-size:35px;
+}
+
+.contenedor-beneficios{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.beneficio{
+    background:white;
+    width:260px;
+    padding:30px;
+    text-align:center;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+    transition:.3s;
+}
+
+.beneficio:hover{
+    transform:translateY(-8px);
+}
+
+.beneficio i{
+    font-size:55px;
+    color:#2E86DE;
+    margin-bottom:20px;
+}
+
+.beneficio h3{
+    color:#0B3C78;
+    margin-bottom:15px;
+}
+
+.beneficio p{
+    font-size:16px;
+}
+
+.proyeccion{
+    background:white;
+    padding:40px;
+    border-radius:15px;
+    margin-bottom:50px;
+    text-align:center;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+.proyeccion h2{
+    color:#0B3C78;
+    font-size:35px;
+    margin-bottom:20px;
+}
+
+.proyeccion p{
+    font-size:18px;
+    margin-bottom:35px;
+}
+
+.imagenes{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    flex-wrap:wrap;
+}
+
+.tarjeta{
+    width:320px;
+    background:#fff;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+    transition:.3s;
+}
+
+.tarjeta:hover{
+    transform:translateY(-8px);
+}
+
+.tarjeta img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.tarjeta h3{
+    background:#0B3C78;
+    color:white;
+    padding:15px;
+}
+
+.formulario{
+    background:white;
+    max-width:700px;
+    margin:0 auto 50px;
+    padding:40px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+.formulario h2{
+    text-align:center;
+    color:#0B3C78;
+    margin-bottom:30px;
+}
+
+.formulario form{
+    display:flex;
+    flex-direction:column;
+}
+
+.formulario input,
+.formulario select,
+.formulario textarea{
+    width:100%;
+    padding:14px;
+    margin-bottom:18px;
+    border:1px solid #999;
+    border-radius:8px;
+    font-size:16px;
+}
+
+.formulario textarea{
+    min-height:130px;
+    resize:vertical;
+}
+
+.formulario input:focus,
+.formulario select:focus,
+.formulario textarea:focus{
+    outline:none;
+    border:2px solid #2E86DE;
+}
+
+.formulario button{
+    background:#0B3C78;
+    color:white;
+    border:none;
+    padding:15px;
+    border-radius:8px;
+    font-size:17px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.formulario button:hover{
+    background:#2E86DE;
+}
+
+@media(max-width:992px){
+
+.contenedor-beneficios{
+    gap:20px;
+}
+
+.beneficio{
+    width:300px;
+}
+
+}
+
+@media(max-width:768px){
+
+main{
+    width:95%;
+}
+
+.banner-bachillerato{
+    padding:70px 20px;
+}
+
+.banner-texto h1{
+    font-size:35px;
+}
+
+.banner-texto p{
+    font-size:18px;
+}
+
+.informacion,
+.proyeccion,
+.formulario{
+    padding:25px;
+}
+
+.contenedor-beneficios{
+    flex-direction:column;
+    align-items:center;
+}
+
+.beneficio{
+    width:100%;
+    max-width:350px;
+}
+
+.imagenes-futuro{
+    flex-direction:column;
+    align-items:center;
+}
+
+.tarjeta{
+    width:100%;
+    max-width:350px;
+}
+
+}
+
+@media(max-width:480px){
+
+.banner-texto h1{
+    font-size:28px;
+}
+
+.informacion h2,
+.beneficios h2,
+.proyeccion h2,
+.formulario h2{
+    font-size:28px;
+}
+
+}
+footer{
+    background-color:#1f3864;
+    color:white;
+    padding:25px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}

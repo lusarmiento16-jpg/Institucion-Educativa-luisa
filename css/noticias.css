@@ -1,0 +1,301 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.main-header{
+    background-color: #e5e5e5;
+    padding: 15px 20px;
+}
+
+.header-left{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo-container img{
+    width: 80px;
+    height: auto;
+}
+
+.title-container h1{
+    margin: 0;
+    font-size: 28px;
+    color: #000;
+    font-family: sans-serif;
+}
+
+.slogan{
+    margin-top: 5px;
+    font-size: 16px;
+    font-style: italic;
+    color: #666;
+}
+
+nav{
+    background-color: #757070;
+}
+
+.menu{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+
+    list-style: none;
+}
+
+.menu li{
+    position: relative;
+}
+
+.menu a{
+    display: block;
+    padding: 15px 20px;
+
+    text-decoration: none;
+    color: #101010;
+}
+
+.menu a:hover{
+    background-color: #2e5597;
+    color: #000;
+}
+
+.submenu{
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 210px;
+    list-style: none;
+    background-color: #2e5597;
+}
+
+.con-submenu:hover .submenu{
+    display: block;
+}
+
+.submenu a{
+    padding: 12px 20px;
+    color: #000;
+}
+
+.submenu a:hover{
+    background-color: #3f6bb5;
+}
+main{
+    width:90%;
+    max-width:1200px;
+    margin:40px auto;
+}
+
+.banner-noticias{
+    height:500px;
+    background-image:linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),url("../img/noticias.png");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    border-radius:15px;
+    margin-bottom:50px;
+}
+
+.banner-texto{
+    color:white;
+    max-width:850px;
+}
+
+.banner-texto h1{
+    font-size:55px;
+    margin-bottom:20px;
+}
+
+.banner-texto p{
+    font-size:22px;
+    line-height:1.6;
+}
+
+.noticias{
+    background:#eef4fb;
+    padding:50px 35px;
+    border-radius:15px;
+    margin-bottom:60px;
+}
+
+.noticias h2{
+    text-align:center;
+    color:#0B3C78;
+    font-size:40px;
+    margin-bottom:15px;
+}
+
+.descripcion{
+    text-align:center;
+    max-width:800px;
+    margin:0 auto 40px;
+    font-size:18px;
+}
+
+.contenedor-noticias{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.noticia{
+    width:330px;
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+    transition:.3s;
+}
+
+.noticia:hover{
+    transform:translateY(-8px);
+}
+
+.noticia img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.contenido{
+    padding:20px;
+}
+
+.contenido span{
+    color:#2E86DE;
+    font-size:14px;
+    font-weight:bold;
+}
+
+.contenido h3{
+    color:#0B3C78;
+    margin:15px 0;
+    font-size:24px;
+}
+
+.contenido p{
+    text-align:justify;
+    line-height:1.6;
+}
+
+.eventos{
+    background:#0B3C78;
+    padding:50px;
+    border-radius:15px;
+    margin-bottom:50px;
+}
+
+.eventos h2{
+    text-align:center;
+    color:white;
+    font-size:40px;
+    margin-bottom:40px;
+}
+
+.contenedor-eventos{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    flex-wrap:wrap;
+}
+
+.evento{
+    width:220px;
+    background:rgba(255,255,255,.12);
+    padding:30px;
+    text-align:center;
+    border-radius:15px;
+    transition:.3s;
+}
+
+.evento:hover{
+    transform:translateY(-8px);
+    background:rgba(255,255,255,.2);
+}
+
+.evento h3{
+    font-size:55px;
+    color:#64B5F6;
+}
+
+.evento p{
+    color:white;
+    font-size:20px;
+    margin:10px 0;
+}
+
+.evento span{
+    color:#f2f2f2;
+    font-size:18px;
+}
+
+@media(max-width:768px){
+
+main{
+    width:95%;
+}
+
+.banner-noticias{
+    height:380px;
+}
+
+.banner-texto h1{
+    font-size:38px;
+}
+
+.banner-texto p{
+    font-size:18px;
+}
+
+.noticia{
+    width:100%;
+    max-width:360px;
+}
+
+.contenedor-eventos{
+    flex-direction:column;
+    align-items:center;
+}
+
+.evento{
+    width:100%;
+    max-width:300px;
+}
+
+}
+
+@media(max-width:480px){
+
+.banner-texto h1{
+    font-size:30px;
+}
+
+.banner-texto p{
+    font-size:17px;
+}
+
+.noticias h2,
+.eventos h2{
+    font-size:30px;
+}
+
+}
+footer{
+    background-color:#1f3864;
+    color:white;
+    padding:25px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}

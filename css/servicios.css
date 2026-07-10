@@ -1,0 +1,294 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.main-header{
+    background-color: #e5e5e5;
+    padding: 15px 20px;
+}
+
+.header-left{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo-container img{
+    width: 80px;
+    height: auto;
+}
+
+.title-container h1{
+    margin: 0;
+    font-size: 28px;
+    color: #000;
+    font-family: sans-serif;
+}
+
+.slogan{
+    margin-top: 5px;
+    font-size: 16px;
+    font-style: italic;
+    color: #666;
+}
+
+nav{
+    background-color: #757070;
+}
+
+.menu{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+
+    list-style: none;
+}
+
+.menu li{
+    position: relative;
+}
+
+.menu a{
+    display: block;
+    padding: 15px 20px;
+
+    text-decoration: none;
+    color: #101010;
+}
+
+.menu a:hover{
+    background-color: #2e5597;
+    color: #000;
+}
+
+.submenu{
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 210px;
+    list-style: none;
+    background-color: #2e5597;
+}
+
+.con-submenu:hover .submenu{
+    display: block;
+}
+
+.submenu a{
+    padding: 12px 20px;
+    color: #000;
+}
+
+.submenu a:hover{
+    background-color: #3f6bb5;
+}
+main{
+    width:90%;
+    max-width:1200px;
+    margin:40px auto;
+}
+
+.banner-servicios{
+    height:500px;
+    background-image:linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),url("../img/servicios institucionales.jpeg");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    border-radius:15px;
+    margin-bottom:50px;
+}
+
+.banner-texto{
+    color:white;
+    max-width:850px;
+}
+
+.banner-texto h1{
+    font-size:55px;
+    margin-bottom:20px;
+}
+
+.banner-texto p{
+    font-size:22px;
+    line-height:1.6;
+}
+
+.servicios{
+    background:#eef4fb;
+    padding:50px 35px;
+    border-radius:15px;
+    margin-bottom:60px;
+}
+
+.servicios h2{
+    text-align:center;
+    color:#0B3C78;
+    font-size:40px;
+    margin-bottom:15px;
+}
+
+.descripcion{
+    text-align:center;
+    max-width:800px;
+    margin:0 auto 40px;
+    font-size:18px;
+}
+
+.contenedor-servicios{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:30px;
+}
+
+.servicio{
+    width:330px;
+    background:white;
+    border-top:6px solid #2E86DE;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+    transition:.3s;
+}
+
+.servicio:hover{
+    transform:translateY(-8px);
+}
+
+.servicio img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.servicio h3{
+    color:#0B3C78;
+    padding:20px 20px 10px;
+}
+
+.servicio p{
+    padding:0 20px 25px;
+    text-align:justify;
+    line-height:1.6;
+}
+
+.ventajas{
+    background:#0B3C78;
+    padding:60px 40px;
+    border-radius:15px;
+    margin-bottom:60px;
+}
+
+.ventajas h2{
+    text-align:center;
+    color:white;
+    font-size:42px;
+    margin-bottom:45px;
+}
+
+.contenedor-ventajas{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:30px;
+}
+
+.ventaja{
+    width:240px;
+    background:rgba(255,255,255,.10);
+    padding:30px 20px;
+    border-radius:15px;
+    text-align:center;
+    transition:.3s;
+}
+
+.ventaja:hover{
+    transform:translateY(-8px);
+    background:rgba(255,255,255,.18);
+}
+
+.ventaja i{
+    font-size:60px;
+    color:#64B5F6;
+    margin-bottom:20px;
+}
+
+.ventaja h3{
+    color:white;
+    margin-bottom:15px;
+}
+
+.ventaja p{
+    color:#f5f5f5;
+    line-height:1.7;
+}
+
+@media(max-width:768px){
+
+main{
+    width:95%;
+}
+
+.banner-servicios{
+    height:380px;
+    padding:20px;
+}
+
+.banner-texto h1{
+    font-size:38px;
+}
+
+.banner-texto p{
+    font-size:18px;
+}
+
+.servicio{
+    width:100%;
+    max-width:360px;
+}
+
+.contenedor-ventajas{
+    flex-direction:column;
+    align-items:center;
+}
+
+.ventaja{
+    width:100%;
+    max-width:350px;
+}
+
+}
+
+@media(max-width:480px){
+
+.banner-texto h1{
+    font-size:30px;
+}
+
+.banner-texto p{
+    font-size:17px;
+}
+
+.servicios h2,
+.ventajas h2{
+    font-size:30px;
+}
+
+}
+
+footer{
+    background:#1f3864;
+    color:white;
+    padding:25px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
