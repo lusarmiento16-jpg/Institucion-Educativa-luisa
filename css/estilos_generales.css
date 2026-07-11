@@ -147,6 +147,34 @@ nav{
     transform:translateY(-3px);
 }
 
+.frase-dia{
+    width: 90%;
+    max-width: 1000px;
+    background-color: #ffffff;
+    margin: 50px auto;
+    padding: 10px 25px;
+    border-radius: 20px;
+    border-top: 6px solid #1f3864;
+    border-bottom: 3px solid #7db7e8;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.12);
+}
+
+.texto-frase{
+    color: #000000;
+    font-size: 18px;
+    font-style: italic;
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+.autor{
+    display: block;
+    text-align: right;
+    color: #555;
+    font-size: 20px;
+    font-weight: bold;
+}
+
 .inicio-imagen{
     width:60%;
 }
