@@ -3,7 +3,10 @@
     padding: 0;
     box-sizing: border-box;
 }
-
+.logo-container img{
+    width: 150px;
+    height: auto;
+}
 .main-header{
     background-color: #e5e5e5;
     padding: 15px 20px;
@@ -16,7 +19,7 @@
 }
 
 .logo-container img{
-    width: 80px;
+    width: 200px;
     height: auto;
 }
 
@@ -25,13 +28,6 @@
     font-size: 28px;
     color: #000;
     font-family: sans-serif;
-}
-
-.slogan{
-    margin-top: 5px;
-    font-size: 16px;
-    font-style: italic;
-    color: #666;
 }
 
 nav{
